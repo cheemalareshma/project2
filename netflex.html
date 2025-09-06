@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>netflex clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin:0;
+            padding:0;
+
+            
+        }
+        body{
+            overflow-x: hidden;
+        }
+        .container{
+            height:max-content;
+            background-position: center;
+        }
+       
+        .header{
+            height:700px;
+            background-image:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)) ,url("netflex.jpg");
+            background-size:cover;
+            
+        }
+        .menu{
+        height:40px;
+        width:100%;
+        display:flex;
+        justify-content: space-around;
+        align-items: center;
+        
+        }
+        .box{
+            height:20px;
+            width:220px;
+            display:flex;
+            justify-content:space-between;
+            color:white;
+        }
+      
+      
+        h2{
+            color:red;
+            font-size:2rem;
+        }
+       
+        .select{
+            height:18px;
+            display:flex;
+            padding:10px;
+            border:1px solid white;
+            background-color: black;
+            border-radius:5px;
+        }
+        .select1{
+            display:flex;
+            height:15px;
+            width:82px;
+            color:white;
+            border:none;
+            background-color: black;
+            margin-left: 2px;
+        }
+      
+        button{
+            text-align: center;
+            height:40px;
+            width:82px;
+            background-color: orangered;
+            border-radius: 7px;
+            font-weight:800;
+            color:white;
+            border: none;
+            font-size: 1rem;
+        }
+        button:active{
+         transform: scale(1.2);
+        }
+        .gap{
+            height:200px;
+            width:100%;
+        }
+        .matter{
+            height:220px;
+            width:100%;
+            
+            display: flex;
+            justify-content: center;
+        }
+        .text{
+            height:220px;
+            width:600px;
+            color:white;
+            text-align: center;
+            align-content: center;
+            display:grid;
+            
+        }
+        h1{
+            font-size:3.5rem;
+        }
+        p{
+          font-size: 1.3rem;  
+        }
+        .para1{
+            font-weight: 800;
+        }
+        .emailinput{
+            height:50px;
+            width:600px;
+            display:flex;
+            justify-content: space-between;
+        }
+        input{
+            height:50px;
+            width:350px;
+            background-color: transparent;
+            border-radius:3px;
+            font-size:1rem;
+            color:gray;
+            border:0.5px solid gray;
+            padding:2px;
+        }
+        .emailinput button{
+            height:55px;
+            width:230px;
+            background-color: red;
+            font-size:1.5rem;
+        }
+        .main{
+            background-image: linear-gradient(to top ,rgba(0, 0, 0, 0.589) 80%,midnightblue);
+            color:white;
+            height: 1000%;
+            width:100%;
+            background-color: black;
+        }
+        .line{
+            height:60px;
+            width:100%;
+            border:4px solid pink;
+            border-radius:50%;
+            border-color:red transparent transparent transparent;
+        }
+        .main p{
+            margin-left:30px;
+            font-weight:600;
+        }
+        .scroll-container{
+            position:relative;
+            overflow:hidden;
+        }
+        
+        .movies{
+            margin-top:20px;
+            height:350px;
+            width:fit-content;
+            padding:10px;
+            display:flex;
+            flex:0 0 auto;
+            justify-content: space-around;
+            scroll-behavior: smooth;
+            
+        }
+
+    .scroll-content::-webkit-scrollbar {
+      display: none; /* hide scrollbar */
+    }
+       
+        .boxs{
+            height:300px;
+            width:250px;
+            border-radius:10px;
+            background-size:cover;
+            transition:transform 0.3s;
+            overflow:hidden;
+            gap:20px;
+        }
+        
+         .movie1{  
+            background-image: url("retro.jpg");
+            
+        }
+
+        .movie2{ 
+            background-image: url("hit3.jpg");
+
+        }
+
+        .movie3{ 
+            background-image: url("chaava.jpeg");
+
+        }
+
+        .movie4{ 
+            background-image: url("sikindar.jpg");
+
+        }
+        .movie5{ 
+            background-image: url("royals.jpg");
+
+        }
+        .movie6{
+            background-image: url("royals.jpg");
+
+        }
+        .movie7{
+            background-image: url("royals.jpg");
+
+        }
+        .movie8{
+            background-image: url("royals.jpg");
+
+        }
+        .movie9{
+            background-image: url("royals.jpg");
+
+        }
+        .movie10{
+            background-image: url("royals.jpg");
+
+        }
+        .boxs h1{
+            position:relative;
+            top:80%;
+            left:80%;
+            color:white;
+        }
+        .boxs:hover{
+            transform: scale(1.1);
+        }
+        .newdiv{
+         margin-left:30%;
+         margin-top:70px;
+         display:flex;
+         flex-flow:column;
+         justify-content:space-evenly;
+         padding:40px;
+         border-radius: 5px;
+        }
+        .signinbtn{
+            height:50px;
+            width:90%;
+            border-radius: 5px;
+            font-size:1.5rem;
+
+        }
+        .forgot a{
+            color: white;
+        }
+        .code{
+            height: 50px;
+            width:90%;
+            background-color:gray;
+            color:white;
+            text-align: center;
+        }
+        .reasons{
+            height:400px;
+            width:100%;
+            
+        }
+        .reasons h3{
+            font-size:1.5rem;
+            margin-left:40px;
+        }
+        .icons{
+            height:400px;
+            width:90%;
+            margin-top: 20px;
+            display:flex;
+            justify-content: space-around;
+        }
+        .icon{
+            height:300px;
+            width:250px;
+            background-image: linear-gradient(to bottom,#1a0b3f,#482d85,rgba(0, 128, 58, 0.205));
+            border-radius: 5px;
+            padding:5px;
+        }
+        .icon h2{
+            color:white;
+            font-size:1.8rem;
+        }
+        .icon p{
+            margin-top: 10px;
+            font-size:17px;
+            color:lightblue;
+            box-sizing: border-box;
+        }
+        .bottomtext{
+            height:300px;
+            width:100%;
+            color:white;
+            margin-top:30px;
+            background-image: linear-gradient(to top,gray,black);
+            display:flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-content: center;
+        }
+        
+        .bottomtext li{
+            list-style-type:none;
+        }
+        
+
+        .questions{
+            height:fit-content;
+            width: 100%;
+            padding:20px;
+            display:flex;
+            flex-direction: column;
+            justify-content:space-evenly;
+
+        }
+        .question{
+            height:70px;
+            width:80%;
+            background-color:rgba(128, 128, 128, 0.445);
+            color:white;
+            font-size:1.5rem;
+            font-weight: 550;
+            border-radius: 3px;
+            padding-left:10px;
+            display:flex;
+            justify-content:space-between;
+            align-items: center;
+            margin-left:70px;
+            cursor: pointer;
+        }
+        .faq.active .ans{
+            max-height: 300px;
+        }
+        
+        .ans{
+            width:80%;
+            height:50%;
+            padding-left:4%;
+            font-size:60px;
+            border-top:1px solid #000;
+            max-height:0px;
+            overflow: hidden;
+            transition: max-height 0.2s ease-in-out;
+            
+        }
+        .faq.active .ans{
+         max-height: 400px;
+        }
+        /*.faq .plus{
+            transition: all 0.3s ease-in-out;
+        }*/
+        .faq.active .plus{
+            transform: rotate(45deg);
+        }
+        
+        .question:hover{
+        background-color:rgba(105, 105, 105, 0.74);
+        }
+        .plus{
+        height:50px;
+        width:40px;
+        position:relative;
+        padding-right:20px;
+        margin-top:25px;
+        transform: all 0.3s ease-in-out;
+        }
+        .plus::after{
+        height:2px;
+        width:30px;
+        position:absolute;
+        background-color: white;
+        content: "";
+        border-radius: 2px;
+        }
+        .plus::before{
+            height:30px;
+            width:2px;
+            background-color: white;
+            position:absolute;
+            top:-14px;
+            left:14px;
+            content: "";
+            border-radius: 2px;
+        }
+       
+        .fa-chevron-left,.fa-chevron-right{
+            font-size:50px;
+            color: #fff;
+            position:relative;
+            top:45%;
+        }
+        .fa-chevron-right{
+            right:50%;
+        }
+        .fa-chevron-left{
+            left:15px;
+        }
+        .para{
+            background-color: black;
+            color:white;
+            text-align:center;
+        }
+        .bottommail{
+            height:100px;
+            width:100%;
+            background-color:black;
+            text-align:center;
+            display:flex;
+            justify-content: center;
+            padding:15px;
+            overflow: hidden;
+        }
+        .bottommail .emailinput{
+            width:700px;
+        }
+        .bottommail input{
+             width:550px;
+        }
+        .queries{
+            height:200px;
+            width:100%;
+            background-color: black;
+            color:white;
+            display:flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            
+        }
+        ul{
+            display:flex;
+            justify-content:space-around;
+        }
+        li{
+            list-style-type:none;
+        }
+        li a{
+            color:rgba(255, 255, 255, 0.753);
+            font-size:15px;
+        }
+        
+
+        
+     
+       
+       
+       
+        
+        
+       
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="header">
+        <div class="menu">
+                <h2>NETFLEX</h2>
+            <div class="box">
+                <div class="select">
+                <i class="fa-solid fa-language"></i>
+                    <select class="select1">
+                    <option>English</option>
+                    <option>hindi</option>
+                </select>
+            </div>
+                <button class="btn">sign in</button>
+            </div>
+        </div>
+        <div class="gap"></div>
+        <div class="matter">
+        <div class="text">
+          <h1>Unlimited movies,TV shows and more</h1>
+          <p class="para1">starts at 145 cancel at any time.</p>
+          <br>
+          <p>Ready to watch?Enter your email to create or restart your membership.</p>
+          <br>
+          <div class="emailinput">
+            <input type="email" placeholder="Email address">
+            <button>Get Started  ></button>
+          </div>
+        </div>
+       </div>
+       <div class="gap"></div>
+    </div>
+       <div class="main">
+        <div class="line"></div>
+       <p>Trending Now</p>
+       <div class="scroll-container">
+       <div class="movies" id="scroll-row">
+        <i class="fa-solid fa-chevron-left" onclick="scrollleft()"></i>
+
+            <div class="movie1 boxs"><h1>1</h1></div>
+            <div class="movie2 boxs"><h1>2</h1></div>
+            <div class="movie3 boxs"><h1>3</h1></div>
+            <div class="movie4 boxs"><h1>4</h1></div>
+            <div class="movie5 boxs"><h1>5</h1></div>
+            <div class="movie6 boxs"><h1>6</h1></div>
+            <div class="movie7 boxs"><h1>7</h1></div>
+            <div class="movie8 boxs"><h1>8</h1></div>
+            <div class="movie9 boxs"><h1>9</h1></div>
+            <div class="movie10 boxs"><h1>10</h1></div>
+            <i class="fa-solid fa-chevron-right" onclick="scrollright()"></i>
+
+       </div>
+       </div>
+       <div class="reasons">
+        <h3>More reasons to join</h3>
+        <div class="icons">
+            <div class="icon icon1">
+                <h2>Enjoy on your TV</h2>
+                <p>Watch on smart TVs,<br>PlayStation,Xbox,<br>Chromecast,Apple TV,Blue-<br>ray players and more.</p>
+            </div>
+            <div class="icon icon2">
+                <h2>Download your shows to watch offline</h2>
+                <p>Save your favourite easily<br> and always have something <br>to watch.</p>
+            </div>
+            <div class="icon icon3">
+                <h2>Watch <br>everywhere</h2>
+                <p>Stream unlimited movies<br>and TV shows on your<br>phone,tablet,laptop and<br>TV.</p>
+            </div>
+            <div class="icon icon4">
+                <h2>Create profiles<br>for kids</h2>
+                <p>Send kids on adventures<br>with their favourite<br>characters in a space made<br>just for them-free with<br>your membership.</p>
+            </div>
+        </div>
+       </div>
+       <div class="questions">
+        <p>Frequently Asked Questions</p>
+        <div class="faq">
+        <div class="question">What is Netflix?
+            <div class="plus"></div></div>
+            <div class="ans"><p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more – on thousands of internet-connected devices.
+               <br>
+             You can watch as much as you want, whenever you want, without a single ad – all for one low monthly price. There's always something new to discover, and new TV shows and movies are added every week!</p></div></div>
+             <div class="faq">
+             <div class="question">How much does netflix cost?
+            <div class="plus"></div>
+        </div>
+        <div class="ans"><p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p></div></div>
+        <div class="faq">
+        <div class="question">Where can I watch?
+            <div class="plus"></div>
+        </div>
+        <div class="ans"><p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.
+            <br>
+            You can also download your favourite shows with the iOS or Android app. Use downloads to watch while you're on the go and without an internet connection. Take Netflix with you anywhere.</p></div></div>
+            <div class="faq">
+        <div class="question">How do I cancel?
+            <div class="plus"></div>
+        </div>
+        <div class="ans"><p>Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p></div></div>
+        <div class="faq">
+        <div class="question">What can I watch on  Netflix?
+            <div class="plus"></div>
+            </div>
+            <div class="ans"><p>Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.
+            </p></div></div>
+            <div class="faq">
+        
+        <div class="question">Is Netflix good for kids?
+            <div class="plus"></div>
+        </div>
+        <div class="ans"><p>The Netflix Kids experience is included in your membership to give parents control while kids enjoy family-friendly TV shows and films in their own space.
+         <br>
+            Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of content kids can watch and block specific titles you don’t want kids to see.</p></div></div>
+       </div>
+       </div>
+       <div class="mail">
+       <p class="para">Ready to watch? Enter your email to create or restart your membership.</p>
+       <div class="bottommail">
+       <div class="emailinput">
+        <input type="email" placeholder="Email address">
+        <button>Get Started  ></button>
+    </div>
+    </div>
+    </div>
+    <div class="queries">
+        <ul>
+        <li><p>Questions?call<a href="#">000-800-919-1743</a></p></li>
+         <li></li>
+         <li></li>
+         <li></li>
+        </ul>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+          <li><a href="#">Help centre</a></li>
+          <li><a href="#">Account</a></li>
+           <li> <a href="#">Media centre</a></li>
+          </ul>
+
+      <ul>
+     <li><a href="#">Investor Relations</a></li>
+      <li><a href="#">Jobs</a></li>
+       <li><a href="#">Ways to Watch</a></li>
+        <li><a href="#">Terma Of Use</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Cookie Preferences</a></li>
+        <li><a href="#">Corporate Information</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+      <ul>
+       <li> <a href="#">Speed Test</a></li>
+        <li><a href="#">Legal Notices</a></li>
+        <li><a href="#">Only on Netflix</a></li>
+        <li><a href="#"></a></li>
+        
+        </div>
+        </div>
+        </body>
+    
+    <script>
+        let queries=document.querySelector(".queries");
+        let btn=document.querySelector(".btn");
+        let matter=document.querySelector(".matter");
+        let box=document.querySelector(".box");
+        let gap=document.querySelector(".gap");
+        let main=document.querySelector(".main");
+        let header=document.querySelector(".header");
+        let mail=document.querySelector(".mail");
+        mail.style.display="none";
+        function signin(){
+        queries.style.display="none";
+        box.style.display="none";
+        matter.style.display="none";
+        main.style.display="none";
+        header.style.height="1000px";
+         let cont=document.createElement("div");
+         gap.append(cont);
+         cont.style.height="600px";
+         cont.style.width="400px";
+         cont.style.backgroundImage="linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5))";
+         cont.classList.add("newdiv");
+         let signin=document.createElement("h2");
+         signin.innerText="sign in";
+         signin.style.color="white";
+         signin.style.fontSize="3rem";
+         cont.append(signin);
+         let email=document.createElement("input");
+         email.type="email";
+         email.placeholder="Email or Mobile Number";
+         cont.append(email);
+         let password=document.createElement("input");
+         password.placeholder="Password"
+         cont.append(password);
+         let signinbtn=document.createElement("button");
+         signinbtn.innerText="Sign In";
+         signinbtn.classList.add("signinbtn");
+         cont.append(signinbtn);
+         let or=document.createElement("p");
+         or.innerText="OR";
+         or.style.color="white";
+         or.style.marginTop="5px";
+         or.style.textAlign="center";
+         cont.append(or);
+         let code=document.createElement("button");
+         cont.append(code);
+         code.classList.add("code");
+         code.innerText="Use a Sign-In code";
+         let forgot=document.createElement("p");
+         forgot.innerHTML="<a href=#>Forgot Password?</a>";
+         forgot.classList.add("forgot");
+         forgot.style.color="pink";
+         forgot.style.textAlign="center";
+         cont.append(forgot);
+         /*let checkbox=document.createElement("input");
+         checkbox.type="checkbox";
+        // checkbox.style.textBox="Remember me";
+         checkbox.style.color="white";
+         cont.append(checkbox);*/
+        let para=document.createElement("p");
+        para.innerHTML="New to Netflix?<b>Sign up now.<b>";
+        para.style.color="white";
+        para.style.fontSize="1rem";
+        cont.append(para);
+        let para2=document.createElement("p");
+        para2.style.color="gray";
+        para2.style.fontSize="15px";
+        para2.innerHTML="This page is protected by Google reCAPTCHA to<br>  ensure you're not a bot.";
+        cont.append(para2);
+        let learn=document.createElement("p");
+        learn.style.color="blue";
+        learn.style.fontSize="16px";
+        learn.innerHTML="<a href=#>Learn more</a>";
+        cont.append(learn);
+        let bottom=document.createElement("div");
+        bottom.classList.add("bottomtext");
+        cont.after(bottom);
+        const question1=document.createElement("h3");
+        question1.innerText="Questions? Call 000-800-919-1743(Toll-Free)";
+        question1.style.textAlign="center";
+        bottom.append(question1);
+        const ul=document.createElement("ul");
+        const items=['FAQ','Help Centre','Terms of Use','Privacy'];
+        items.forEach((text)=>{
+            const li=document.createElement("li");
+            const a=document.createElement("a");
+            a.setAttribute("href","#");
+            a.style.color="white";
+            a.textContent=text;
+            li.append(a);
+            ul.append(li);
+        });
+        ul.style.display="flex";
+        ul.style.justifyContent="space-evenly";
+        ul.style.alignContent="center";
+        bottom.append(ul);
+        const ul1=document.createElement("ul");
+        const ulitems=['Cookie Preferences','Corporate Information','','',''];
+        ulitems.forEach((val)=>{
+            const liitems=document.createElement("li");
+            const aitems=document.createElement("a");
+            aitems.setAttribute("href","#");
+            aitems.style.color="white";
+            aitems.textContent=val;
+            liitems.append(aitems);
+            ul1.append(liitems);
+        });
+        ul1.style.display="flex";
+        ul1.style.justifyContent="space-evenly";
+        ul1.style.alignContent="center";
+        bottom.append(ul1);
+        const select=document.createElement("select");
+        const options=['English','Hindi'];
+        options.forEach((val)=>{
+            const option=document.createElement('option');
+            option.textContent=val;
+            select.append(option);
+        });
+        select.classList.add("newselect");
+        //select.classList.add("select1");
+       //select.classList.add("select");
+       select.style.backgroundColor="transparent";
+       select.style.height="30px";
+       select.style.width="80px";
+       select.style.color="white";
+       select.style.border="gray solid 1px";
+       select.style.marginLeft="200px";
+        bottom.append(select);
+        
+        }
+        btn.addEventListener("click",signin);
+        let faqs=document.querySelectorAll(".faq");
+        faqs.forEach((que)=>{
+          que.addEventListener("click",()=>{
+           if(que.classList.contains("active")){
+            que.classList.remove("active");
+           }
+           else{
+            que.classList.add("active");
+           }
+          });
+        });
+       /* let faright=document.querySelector(".fa-chevron-right");
+        faright.addEventListener("click",scrollright);
+        let faleft=document.querySelector(".fa-chevron-left");
+        faleft.addEventListener("click",scrollleft);
+        let scroll=document.getElementById("scroll-row");
+        function scrollright(){
+           scroll.scrollBy({
+            left:300,
+            behavior:'smooth'
+           });
+        }
+        function scrollleft(){
+            scroll.scrollBy({
+                left:-300,
+                behavior:'smooth'
+            });
+        }*/
+
+         
+       
+        
+    
+    </script>
+</body>
+</html>
